@@ -1,27 +1,13 @@
 # API reference
 
-## Resource URL
-<https://group-six-prod.colab.duke.edu/api/models/>
+## Available Endpoints
 
-## Resource Information
-|  |  |
-| --- | --- |
-| Response Format | JSON |
-| Requires Authentication? | No |
+[Create Models](Create Models)
 
-## Parameters
-| Name | Required | Description | Default Value | Example |
-| ---- | -------- | ----------- | ------------- | ------- |
-| vendor | required | short, one-line string | | "Fluke" |
-| model_number | required | short, one-line string | | "87V" |
-| description | required | short, one-line string | | "Multimeter" |
-| comment | optional | multi-line string | | "Retired model" |
-| calibration_frequency | optional | integer number of days | | 120 |
-| model_categories | optional | reference to existing model categories | | "Multimeter" |
-| calibration_mode | optional* | indicates supported calibration modes | | |
+[List Models](List Models)
 
-*required for models with non-zero calibration frequencies.
+[Retrieve Model](Retrieve Model)
 
-## Example Request 
+[Update Model](Update Model)
 
-## Example Response
+[Delete Model](Delete Model)
