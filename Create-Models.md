@@ -9,7 +9,7 @@
 | Response Format | JSON |
 | Requires Authentication? | No |
 
-## Parameters
+## Body
 | Name | Required | Description | Default Value | Example |
 | ---- | -------- | ----------- | ------------- | ------- |
 | vendor | required | short, one-line string | | "Fluke" |
@@ -23,5 +23,13 @@
 *required for models with non-zero calibration frequencies.
 
 ## Example Request 
+
+```shell
+response = requests.post(
+'https://group-six-prod.colab.duke.edu/api/models/', 
+headers={'Authorization':'Token SECRET_TOKEN'},
+data={'vendor':'Fluke','model_number':'87V','description':'Multimeter','calibration_frequency':'120','calibration_mode':'all'}
+)
+```
 
 ## Example Response
