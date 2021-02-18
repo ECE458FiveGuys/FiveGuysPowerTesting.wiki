@@ -2,7 +2,7 @@
 
 ## Available Endpoints
 
-[Create Models](Create-Models)
+[Create Model](Create-Model)
 
 [List Models](List-Models)
 
