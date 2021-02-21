@@ -25,10 +25,9 @@
 ## Example Request 
 
 ```shell
-response = requests.post(
-'https://group-six-prod.colab.duke.edu/api/models/', 
-headers={'Authorization':'Token SECRET_TOKEN'},
-data={'vendor':'Fluke','model_number':'87V','description':'Multimeter','calibration_frequency':'120','calibration_mode':'all'}
+response = requests.post('https://group-six-prod.colab.duke.edu/api/models/', 
+                         headers={'Authorization':'Token SECRET_TOKEN'},
+                         data={'vendor':'Fluke','model_number':'87V','description':'Multimeter','calibration_frequency':'120','calibration_mode':'all'}
 )
 ```
 
