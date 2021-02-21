@@ -24,6 +24,7 @@
 response = requests.get(
 'https://group-six-prod.colab.duke.edu/api/models/', 
 headers={'Authorization':'Token SECRET_TOKEN'},
+params={'vendor': 'Fluke'}
 )
 ```
 
