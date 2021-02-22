@@ -18,6 +18,15 @@
 | search | keyword search on all searchable fields | | "F" |
 | search_field | limits search to specified field | | "vendor" |
 
+### Fields
+| Name | SOF | Value |
+| ---- | --- | ----- |
+| Vendor | SOF |`vendor` |
+| Model Number | SOF |`model_number` |
+| Short Description | SOF | `description` |
+| Model Category | SF | `model_categories__name` |
+| Calibration Frequency | O |`calibration_frequency` |
+
 ## Example Request 
 
 ```shell
