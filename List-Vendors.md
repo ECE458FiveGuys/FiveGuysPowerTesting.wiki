@@ -1,0 +1,26 @@
+# API reference
+
+## Resource URL
+<https://group-six-prod.colab.duke.edu/api/models/vendors/>
+
+## Resource Information
+|  |  |
+| --- | --- |
+| Response Format | JSON |
+| Requires Authentication? | Yes |
+
+## Example Request 
+
+```python
+response = requests.get('https://group-six-prod.colab.duke.edu/api/models/vendors/', headers={'Authorization':'Token SECRET_TOKEN'})
+```
+
+## Example Response
+```JSON
+[
+    "AMETEK",
+    "Fluke",
+    "Keysight Technologies",
+    "Teledyne Technologies",
+]
+```
