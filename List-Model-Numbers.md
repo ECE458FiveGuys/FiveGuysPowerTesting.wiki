@@ -10,9 +10,9 @@
 | Requires Authentication? | Yes |
 
 ## Parameters
-| Name | Description | Required | Example |
-| ---- |  ---------- | -------- | ------- |
-| vendor | vendor whose model numbers are requested | Required | "AMETEK" |
+| Name | Required | Description | Example |
+| ---- | -------- | ----------- | ------- |
+| vendor | required | vendor whose model numbers are requested | "AMETEK" |
 
 ## Example Request 
 
