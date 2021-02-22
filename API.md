@@ -6,7 +6,7 @@ Endpoints can be found at /api/
 
 ## [Model](Model)
 
-## Instrument
+## [Instrument](Instrument)
 
 ## Calibration Event
 
