@@ -18,7 +18,7 @@
 | comment | optional | multi-line string | | "Retired model" |
 | calibration_frequency | optional | integer number of days | | 120 |
 | model_categories | optional | reference to existing model categories | | "Multimeter" |
-| calibration_mode | optional* | indicates supported calibration modes | | |
+| calibration_mode | optional* | indicates supported calibration modes | "FILE" | |
 
 *required for models with non-zero calibration frequencies.
 
