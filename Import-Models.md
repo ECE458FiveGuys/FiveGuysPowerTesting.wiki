@@ -12,7 +12,7 @@
 ## Example Request 
 
 ```shell
-response = requests.delete('https://group-six-prod.colab.duke.edu/api/models/4', headers={'Authorization':'Token SECRET_TOKEN'})
+response = requests.post('https://group-six-prod.colab.duke.edu/api/import-models/', headers={'Authorization':'Token SECRET_TOKEN'}, data={"file" : <CSV file object>)
 ```
 
 ## Example Response
