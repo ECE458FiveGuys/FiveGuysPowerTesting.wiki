@@ -2,7 +2,7 @@
 
 Endpoints can be found at /api/
 
-## User
+## [User](User)
 
 ## [Model](Model)
 
