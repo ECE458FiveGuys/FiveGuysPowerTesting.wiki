@@ -10,4 +10,4 @@
 
 [Deactivate User](Deactivate-User)
 
-[Change User Password](Change User Password)
+[Change User Password](Change-User-Password)
