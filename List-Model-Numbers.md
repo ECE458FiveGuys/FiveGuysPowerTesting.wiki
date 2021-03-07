@@ -12,7 +12,7 @@
 ## Parameters
 | Name | Required | Description | Example |
 | ---- | -------- | ----------- | ------- |
-| vendor | required | vendor whose model numbers are requested | "AMETEK" |
+| vendor | optional | vendor whose model numbers are requested | "AMETEK" |
 
 ## Example Request 
 
