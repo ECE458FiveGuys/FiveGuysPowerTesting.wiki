@@ -11,3 +11,5 @@
 [Deactivate User](Deactivate-User)
 
 [Change User Password](Change-User-Password)
+
+[Update Admin Status](Update-Admin-Status)
