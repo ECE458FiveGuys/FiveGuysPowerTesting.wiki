@@ -26,6 +26,7 @@ headers={'Authorization':'Token SECRET_TOKEN'}
 ```
 
 ## Example Response
+```json
 {
     "name": "Admin",
     "email": "admin@localhost",
@@ -34,3 +35,4 @@ headers={'Authorization':'Token SECRET_TOKEN'}
     "username": "admin",
     "is_staff": true
 },
+```
