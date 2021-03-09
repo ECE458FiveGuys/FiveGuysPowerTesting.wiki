@@ -24,7 +24,7 @@ headers={'Authorization':'Token SECRET_TOKEN'}
     {
         "name": "Tyler Bletsch",
         "email": "tkb13@duke.edu",
-        "is_active": True,
+        "is_active": true,
         "id": 23,
         "username": "tkb13@duke.edu",
         "is_staff": false
