@@ -19,6 +19,7 @@ headers={'Authorization':'Token SECRET_TOKEN'}
 ```
 
 ## Example Response
+```json
 [
     {
         "name": "Tyler Bletsch",
@@ -29,3 +30,4 @@ headers={'Authorization':'Token SECRET_TOKEN'}
         "is_staff": false
     },
 ]
+```
