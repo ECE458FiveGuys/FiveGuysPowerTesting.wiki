@@ -6,6 +6,8 @@
 
 [List Users](List-Users)
 
+[List Oauth Users](List-Oath-Users)
+
 [Retrieve User](Retrieve-User)
 
 [Deactivate User](Deactivate-User)
