@@ -29,6 +29,7 @@ response = requests.post('https://group-six-prod.colab.duke.edu/api/models/',
 ```
 
 ## Example Response
+```JSON
 {
     "id": 9,
     "username": "TEST",
@@ -40,3 +41,4 @@ response = requests.post('https://group-six-prod.colab.duke.edu/api/models/',
         "calibration"
     ]
 }
+```
