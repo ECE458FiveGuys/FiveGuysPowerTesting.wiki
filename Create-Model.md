@@ -35,8 +35,18 @@
 ```shell
 response = requests.post('https://group-six-prod.colab.duke.edu/api/models/', 
                          headers={'Authorization':'Token SECRET_TOKEN'},
-                         data={'vendor':'Fluke','model_number':'87V','description':'Multimeter','calibration_frequency':'120','calibration_mode':'ALL'}
+                         data={'vendor':'Fluke','model_number':'87V','description':'Voltmeter','calibration_frequency':'120','calibration_mode':'GUIDED_HARDWARE'}
 )
 ```
 
 ## Example Response
+```json
+{
+    "pk": 68,
+    "vendor": "Fluke",
+    "model_number": "91V",
+    "description": "Voltmeter",
+    "calibration_frequency": "90 00:00:00",
+    "model_categories": []
+}
+```
