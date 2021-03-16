@@ -18,9 +18,17 @@
 | comment | optional | multi-line string | | "Retired model" |
 | calibration_frequency | optional | integer number of days | | 120 |
 | model_categories | optional | reference to existing model categories | | ["Multimeter", "Ammeter"] |
-| calibration_mode | optional* | indicates supported calibration modes | "FILE" | |
+| calibration_mode | optional* | indicates supported calibration modes | "DEFAULT" | |
 
 *required for models with non-zero calibration frequencies.
+
+### Calibration Mode Options
+| Value |
+| ----- |
+| NOT_CALIBRATABLE |
+| DEFAULT |
+| LOAD_BANK |
+| GUIDED_HARDWARE |
 
 ## Example Request 
 
