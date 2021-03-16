@@ -7,7 +7,7 @@
 |  |  |
 | --- | --- |
 | Response Format | JSON |
-| Requires Authentication? | No |
+| Requires Authentication? | Yes |
 
 ## Body
 | Name | Required | Description | Default Value | Example |
