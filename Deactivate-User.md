@@ -18,6 +18,7 @@ response = requests.post('https://group-six-prod.colab.duke.edu/auth/users/5/dea
 ```
 
 ## Example Response
+```json
 {
     "name": "Admin",
     "email": "admin@localhost",
@@ -25,3 +26,4 @@ response = requests.post('https://group-six-prod.colab.duke.edu/auth/users/5/dea
     "id": 15,
     "username": "admin"
 }
+```
