@@ -19,6 +19,8 @@
 | calibration_frequency | optional | integer number of days | | 120 |
 | model_categories | optional | reference to existing model categories | | ["Multimeter", "Ammeter"] |
 | calibration_mode | optional* | indicates supported calibration modes | "DEFAULT" | |
+| approval_required | optional | | False | True |
+| calibrator_categories | optional | model categories that can be used to calibrate instruments of this model | | ["Multimeter", "Ammeter"] |
 
 *required for models with non-zero calibration frequencies.
 
