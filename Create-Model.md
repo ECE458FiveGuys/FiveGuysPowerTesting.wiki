@@ -29,6 +29,7 @@
 | DEFAULT |
 | LOAD_BANK |
 | GUIDED_HARDWARE |
+| CUSTOM |
 
 ## Example Request 
 
